@@ -11,7 +11,7 @@ We did not really deal with any challenges.
 We have a good variation of skills such as programming, design, 3D modelling, texturing, etc. It seems we will all be able to work on our preferred skills together and implement them in this project. Everyone is also friendly and nice, making the collaboration more fun.
 
 ## Number of hours:
-About 90 mins
+About 1-2 hrs
 
 ## Piece of media:
 ![image](https://github.com/user-attachments/assets/2724cd7a-5bc9-4f2a-ad6e-647a968ce685)
