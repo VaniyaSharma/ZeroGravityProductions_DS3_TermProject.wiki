@@ -1,6 +1,6 @@
 # MILESTONE 1 
 ## JAN 28th, 2025, Time Spent: 1.5-2h
-We spent 2 meetings discussing general ideas, like some initial project ideas (observatory, mars rover, star projection, etc.) and what each group member is strongest at / would like to do, which has been listed below! 
+Hi! I'm Rowan! Welcome to my little Dev-Log/blog for this project! We didn't do much this week, due to the Global Game Jam happening this past weekend, but that pace will pick up soon. This week, we spent 2 meetings discussing general ideas, like some initial project ideas (observatory, mars rover, star projection, etc.) and what each group member is strongest at / would like to do, which has been listed below! 
 Successes:
 * Our group gets along quite well, and we seem like a good team composition programmer/artist ratio-wise. 
 Challenges:
