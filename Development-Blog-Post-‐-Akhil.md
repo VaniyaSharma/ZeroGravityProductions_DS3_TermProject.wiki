@@ -9,7 +9,7 @@ Current challenges
 
 ## Successes 
 - A github repo has been created
-> Discussion about preferred roles 
+- Discussion about preferred roles 
 > Programming: C,C++, python and javascript (a bit rusty), HTML and css, Design, critique, Uv mapping and texturing.
 
 ## Number of hours spent on the project:
