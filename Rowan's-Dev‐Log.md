@@ -12,8 +12,11 @@ Challenges:
 # MILESTONE 2 
 ## FEB 4th, 2025, Time Spent: 2h
 For this week's update, we discussed concepts and ideas more thoroughly, and settled on a general concept! Our idea involves a Pro-topian future styled experience, where users get to experience a bunch of different aspects of ArtEngine's New Suns project! As for what I did in particular, I made some concept art for the environment, and a logo for the team with our new name: Zero Gravity Productions!! Images attached at the bottom!
+
 Successes: 
 * We actually nailed down our idea! Everyone seems on board with the theme, and our meetings were quick but efficient.
+
 Challenges: 
 * Scheduling. Our meeting time of Tuesday, before the Milestone is due, does NOT work for a couple of our members, so we have to re-evaluate what time is best to meet each week.
+
 ![ZeroG_Concept](https://github.com/user-attachments/assets/82611ba2-d4fd-47d3-bb6b-1ac4ddcad777)
