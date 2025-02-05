@@ -39,7 +39,7 @@ Current challenges
 5 hours - Prototyping code in another assignment
 
 ## 1 piece of media
-
+Logo created by Rowan
 ![Untitled_Artwork](https://github.com/user-attachments/assets/546b6724-6de4-418c-bea1-f6a61adedf94)
 
 ***
