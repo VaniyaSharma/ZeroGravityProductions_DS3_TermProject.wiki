@@ -20,3 +20,4 @@ Challenges:
 * Scheduling. Our meeting time of Tuesday, before the Milestone is due, does NOT work for a couple of our members, so we have to re-evaluate what time is best to meet each week.
 
 ![ZeroG_Concept](https://github.com/user-attachments/assets/82611ba2-d4fd-47d3-bb6b-1ac4ddcad777)
+![ZeroG_Final](https://github.com/user-attachments/assets/a7f1e3c8-bf09-4eee-859e-9a370a60ac25)
