@@ -40,6 +40,6 @@ Current challenges
 
 ## 1 piece of media
 
-https://cdn.discordapp.com/attachments/1331629081451692064/1336491223623663616/Untitled_Artwork.png?ex=67a3fff2&is=67a2ae72&hm=f99557a5f9495f1506e2eb7c804153a19eda0fd479b228800bf304c74377ef05&
+![Untitled_Artwork](https://github.com/user-attachments/assets/546b6724-6de4-418c-bea1-f6a61adedf94)
 
 ***
