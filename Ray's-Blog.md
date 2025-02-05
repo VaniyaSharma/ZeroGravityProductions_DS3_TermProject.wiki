@@ -1,3 +1,20 @@
+# Week 2 - February 4th 2025
+
+We had a meeting today to better hash out our ideas for the project.
+
+After our discussion last week regarding our theme - the advancement of human society due to theoretical inventions described in the New Suns project - we compared some concept art and discussed more ideas. I think our main success has been our discussions, since I think we've narrowed down our vision without speaking over one another or outright dismissing ideas. The focus and challenge this time was more so on evaluating the feasibility of our ideas rather than idea generation.
+
+We plan to speak to the client again to get a clearer idea of the New Suns exhibits.
+
+I would say we're up to 3 hours on the project now. Woo-hoo!
+
+Please find attached Rowan's most recent concept art piece from our discussion.
+
+![Untitled_Artwork](https://github.com/user-attachments/assets/9d7f6460-d2b8-48ad-b17a-556762a86228)
+
+
+***
+
 # Week 1 - January 28th 2025
 
 Good evening! I've just joined the team.
