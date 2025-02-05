@@ -29,5 +29,34 @@ An Intertestig watch : How Wimbledon graduate Charmiane Chikiwa created a VR gam
 link: https://www.youtube.com/watch?v=w22Gv7VHwg4
 
 
+# **Milestone 2**
+## February 4th, 2025, Hours Spent: 2hrs (appromiately)
 
- 
+This week my team met up two times (Friday and Tuesday). We discussed ideas for our project and the kind of theme we would like to focus on. We also visited ArtEngine to get an idea about our client, this helped understand our requirements and expectations alot better.
+
+Our idea focuses on a Pro-topian futuristic style. It involves multiple smaller expereinces that helps the users explore the different projects and ascpects of ArtEngine's New Sun project. It will act like kind of a trailer to the New Suns project giving the users an idea of what to expect.
+
+### **Successes**
+I would say we had great successes this week. These would be:
+* I came up with a team name for us! We are the **Zero Gravity Productions!**
+* We came up with a logo design - done by Rowan
+* We came up with a couple of concept ideas and sketches for our idea. I created a collage for the same(attached bellow)
+* We also created a trello board for our tasks backlog.
+* Some of us also worked on learning/understanding the player-world interaction by working on our assignment 2.
+* Lastly, our biggest success for the week would be finally confirming an idea for our project! 
+
+### **Challenges**
+A challenge that we our currently facing is being able to schedule a common time to conduct team meetings other than during class. 
+
+### **Piece of Media**
+1. Group logo
+![image](https://github.com/user-attachments/assets/2d6e7231-71b7-41f2-92d2-c27e07159f77)
+
+2. Concept collage
+![idea](https://github.com/user-attachments/assets/3e066c55-5066-4daf-84a3-0fbf945eaee8)
+
+3.Trello Task backlog
+![image](https://github.com/user-attachments/assets/186d3e3e-ba85-4d80-809b-f1026cf62961)
+
+An Intertestig watch : A Protopian Frontier | Jenny Johnston
+https://www.youtube.com/watch?v=8kXdVyIriRk
