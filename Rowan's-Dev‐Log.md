@@ -35,4 +35,4 @@ Challenges:
 
 ![HousesConceptArt](https://github.com/user-attachments/assets/c06afe71-8f7a-4fbf-aec2-ca1fa4ab6dce)
 ![HousesBaseForm](https://github.com/user-attachments/assets/7e5dc1e9-c43c-4f45-b54a-f946c4474605)
-![HousesBaseForm2](https://github.com/user-attachments/assets/7e93c2f1-60f2-4184-a49f-c562e1c44701)
+![HousesBaseForm2](https://github.com/user-attachments/assets/81c130c3-5dc0-415e-8bca-a4e527218448)
