@@ -62,6 +62,7 @@ Current challenges
 ## Number of hours spent on the project:
 
 1 hour - Discord Call
+
 8 hour - Coding
 
 ## 1 piece of media
