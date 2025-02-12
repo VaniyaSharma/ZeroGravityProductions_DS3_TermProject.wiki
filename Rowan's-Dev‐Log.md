@@ -21,3 +21,18 @@ Challenges:
 
 ![ZeroG_Concept](https://github.com/user-attachments/assets/82611ba2-d4fd-47d3-bb6b-1ac4ddcad777)
 ![ZeroG_Final](https://github.com/user-attachments/assets/a7f1e3c8-bf09-4eee-859e-9a370a60ac25)
+
+***
+# MILESTONE 3
+## FEB 11th, 2025, Time Spent: 4-5h
+For this week's update, we met on Friday to discuss progress, and then assigned tasks to the 3 modelers and 3 programmers to get done for Wednesday. My task was concept art and basic models for the 6 houses that comprise a bunch of the environment for our project!
+
+Successes:
+* I actually was pretty productive in modeling, and was able to get a lot done! We are moving towards a functional prototype environment, and should have it by the end of this week!
+
+Challenges: 
+* We had a bit of a disagreement on some of the design and architecture themes, but it wasn't too much of an issue, as we smoothed it our relatively quickly.
+
+![HousesConceptArt](https://github.com/user-attachments/assets/c06afe71-8f7a-4fbf-aec2-ca1fa4ab6dce)
+![HousesBaseForm](https://github.com/user-attachments/assets/7e5dc1e9-c43c-4f45-b54a-f946c4474605)
+![HousesBaseForm2](https://github.com/user-attachments/assets/7e93c2f1-60f2-4184-a49f-c562e1c44701)
