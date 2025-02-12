@@ -1,3 +1,17 @@
+# Week 3 - February 11th 2025
+
+This week leading up to our meeting, we have each worked on our own goals we set last week.
+My goal was to determine how best we would load between scenes, and I found the link function to be our best option after some experimentation. I do however still need to determine how to work with this in the CirclesXR framework, as the addition of multiple users will likely complicate the process.
+
+We have received a more thorough guideline of the New Suns exhibition pieces and plan to review them as a team.
+
+I would estimate I've increased my time spent on the project to roughly 6 or 7 hours.
+
+I don't have an image for this week's update as my laptop (which contains my test code) is not with me at the moment. I hope to edit this tomorrow, but that's a blunder on my part.
+
+
+***
+
 # Week 2 - February 4th 2025
 
 We had a meeting today to better hash out our ideas for the project.
