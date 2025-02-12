@@ -1,3 +1,22 @@
+# Milestone 3
+### Brief Overview:
+Our team assigned different tasks to 3 programmers and 3 modelers and we have been working on them the past week. We talked more about how we want the environment to look like in our project and certain architecture types. 
+
+### Successes:
+We had good successes this week as everyone is working on their tasks and making progress. I made a pond art concept for what we will have in the center of our environment, and currently working on modelling it. It will have 4 bridges on top that connect to the middle, with a pedestal at the center. There will be plants inside to give a solar-punk vibe.
+
+### Challenges:
+We did not really deal with a challenge.
+
+### Number of hours:
+About 3 hrs.
+
+### Piece of media:
+- Pond art concept
+![image](https://github.com/user-attachments/assets/15877580-4f13-4502-81d5-fba2f8b877e0)
+
+***
+
 # Milestone 2
 ### Brief Overview:
 Our team has done 2 meetings, one in person on Friday and an online one on Tuesday. We shared our ideas for the project and narrowed down to what we would like to do. We want to go for a solar-punk pro-topian theme, with a somewhat futuristic village that also has different experiences for ArtEngine's New Sun project in each house. 
