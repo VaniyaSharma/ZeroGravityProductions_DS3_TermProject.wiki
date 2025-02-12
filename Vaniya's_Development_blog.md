@@ -60,3 +60,37 @@ A challenge that we our currently facing is being able to schedule a common time
 
 An Intertestig watch : A Protopian Frontier | Jenny Johnston
 https://www.youtube.com/watch?v=8kXdVyIriRk
+
+# **Milestone 3**
+## February 11th, 2025, Hours Spent: 5-6hrs (appromiately)
+
+For our third mileston's update we were able to start on the modellingna dprogramming elements of our project. Our team met up on Friday to discuss our progress, and then tasks were divided among 3 artists (modelling) and 3 programmers to get done by Wednesday. For my task, I had to work on getting circles running locallyand understand the circles documentation, figure our code for object and user interaction, and optionally create concept art for the rooms that we will be creating relating to the New Suns project.
+
+### **Successes**
+* I was able to get circles running on my computer locally and after reading through the documentation a bit I was able to understand how our projects workflow should be on github. 
+* I was also able to work on object and user interaction due to my Assignment 2 whether I have implemented a drag and drop function for objects in A-frame environment. Furthermore, I was able to figure out an environment change animation where any particular condition can trigger a change in the vr environemnt with a visual animation (to look smooth). I should be able to create a demo for them in circles by the end of this week.
+* Our modelling team were able to create some great basic models or houses, the pedestal and the pond. (images attached below)
+* Lastly, I created a rough concept drawing for one of the rooms we could work on relating to the New Suns experience. The idea I thought of is relating to the "Eva Grant's Cryo-Pods" idea from "A World of Transmogrification and Hybridized Humanity" concept in ArtEngine's concept document. (The concept image for the idea is attached below)
+
+The theme of the room basically would represent a doorway to metamorphosis where we would have cryo-pods and users can interact by placing elements into the cryo-pods on the side to change or transform the human-like figure in the main pod.                                                      
+**Transmogrification Effect**: As the user puts elements into the pod, the human avatar could gradually blend into plant-like textures, metallic surfaces, and fluid-like components, symbolizing the merging of consciousness with the organic and inorganic.
+
+### **Challenges**
+* I do have some doubts regarding how to use the forked circles repository correctly and the methods on how I can start creating a new environment. I should be able to figure it our throught some guidance and reading the documentation more thoroughly.
+* I also feel that our team has some conflicting ideas on how they would or expect the environement to look. However, on Wednesday we will be discussing aesthetics and work on our proposal so that should be helpful.
+
+### **Piece of Media**
+1. Circles repository created 
+Link to repo: https://github.com/VaniyaSharma/ZeroGravityProductions_DS3_circlesxr/tree/main
+![image](https://github.com/user-attachments/assets/717c5ee3-6d66-4552-8840-f4208cbe5fdf)
+
+2. Room concept that I created 
+![WhatsApp Image 2025-02-11 at 22 45 36_8cb43098](https://github.com/user-attachments/assets/bb532e3b-8a24-4cf0-8889-ebcc238e4577)
+
+3.Models created so far (by Rowan and Violet)
+![image](https://github.com/user-attachments/assets/39389dd8-c802-460f-940c-7420793b5828)
+![image](https://github.com/user-attachments/assets/473d7f61-b0a8-44e9-a2f6-72c68cd95ad7)
+
+An Intertestig watch : Experience "The Great Wave" in Virtual Reality! | Art Attack Master Works
+https://www.youtube.com/watch?v=3OAAf2Eo1Gs
+
